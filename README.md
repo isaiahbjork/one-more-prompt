@@ -54,6 +54,6 @@ npm run export
 
 ## Credits
 
-Made by [Isaiah Bjork](https://x.com/isaiah_bjork) with Claude Opus 5.6.
+Made by [Isaiah Bjork](https://x.com/isaiah_bjork).
 
 The code is MIT, so use it however you like. The typeface is Bjork Grotesk Display, derived from [Geist](https://github.com/vercel/geist-font), under the SIL Open Font License in `fonts/OFL.txt`.
